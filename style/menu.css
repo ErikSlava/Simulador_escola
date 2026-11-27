@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("../imagens/patio.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+.butao1, .butao2, .butao3 {
+    display: block;
+    width: 200px;
+    height: 50px;
+    margin: 20px auto;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #70366d;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.logo {
+    display: block;
+    margin: 30px auto;
+    max-width: 200px;
+    height: auto;
+}
